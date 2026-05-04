@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador de senha</title>
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+</head>
+
+<body>
+
+  <div id="container">
+    <img id="img" src="css/illustration.svg" alt="Imagem principal">
+    <h1>Gerador de Senha</h1>
+
+    <div id="password-container">
+      <span id="password"></span>
+        <button id="copy">
+        <i class="fa-solid fa-copy"></i>
+      </button>
+    </div>
+
+
+    <div id="password-itens">
+      <div class="itens">
+        <input type="number" name="size" id="size">
+        <label for="size">
+          Quantidade de Caracteres
+        </label>
+      </div>
+
+      <div class="itens">
+        <input type="checkbox" name="include-uppercase" id="include-uppercase">
+        <label for="include-uppercase">
+          Incluir letra maiuscula
+        </label>
+      </div>
+
+      <div class="itens">
+        <input type="checkbox" name="include-lowercase" id="include-lowercase">
+        <label for="include-lowercase">
+          Incluir letras minuscula
+        </label>
+      </div>
+
+      <div cLass="itens">
+        <input type="checkbox" name="include-number" id="include-number">
+        <label for="include-number">
+          Incluir numeros
+        </label>
+      </div>
+
+      <div class="itens">
+
+        <input type="checkbox" name="include-special-character" id="include-special-character">
+        <label for="include-1special-character">
+          Incluir caracter especial
+        </label>
+      </div>
+
+      <button id="generate">
+        Gerar senha
+      </button>
+    </div>
+  </div>
+
+
+  <script src="./script.js"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+</body>
+
+</html>
